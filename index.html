@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Chef Rahulkumar Gupta — Chef De Partie. Italian fine dining, Michelin kitchens, and international hospitality across London, Doha, and Mumbai." />
+<title>Chef Rahulkumar Gupta — Culinary Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__brand">
+      <span class="nav__mark">RG</span>
+      <span class="nav__name">Chef Rahulkumar</span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#signature">Signature</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#contact" class="nav__cta">Get in Touch</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="top">
+  <div class="hero__bg"></div>
+  <div class="hero__overlay"></div>
+
+  <div class="hero__content">
+    <p class="hero__kicker">Chef De Partie &nbsp;•&nbsp; Italian Fine Dining</p>
+    <h1 class="hero__title">
+      <span class="hero__script">Crafted by</span>
+      <span class="hero__name">Rahulkumar Gupta</span>
+    </h1>
+    <p class="hero__tag">
+      From the lanes of Mumbai to the Michelin kitchens of Mayfair — eight
+      years of pasta, precision, and passion on the plate.
+    </p>
+
+    <div class="hero__cta">
+      <a href="#journey" class="btn btn--primary">Explore the Journey</a>
+      <a href="#contact" class="btn btn--ghost">Hire the Chef</a>
+    </div>
+
+    <div class="hero__stats">
+      <div class="stat"><span class="stat__num" data-count="8">0</span><span class="stat__label">Years in Kitchens</span></div>
+      <div class="stat"><span class="stat__num" data-count="3">0</span><span class="stat__label">Countries Cooked</span></div>
+      <div class="stat"><span class="stat__num" data-count="7">0</span><span class="stat__label">Kitchens Worked</span></div>
+      <div class="stat"><span class="stat__num" data-count="2">0</span><span class="stat__label">Michelin Stars</span></div>
+    </div>
+  </div>
+
+  <a href="#about" class="hero__scroll" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="section__head">
+    <p class="eyebrow">— About the Chef —</p>
+    <h2 class="section__title">Where Tradition Meets the Flame</h2>
+  </div>
+
+  <div class="about__grid">
+    <div class="about__portrait">
+      <div class="portrait__frame">
+        <div class="portrait__img" aria-hidden="true"></div>
+        <div class="portrait__badge">
+          <span>Est.</span>
+          <strong>2018</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="about__body">
+      <p class="about__lead">
+        I am a Chef De Partie currently crafting plates in the heart of London
+        at <strong>Nipotina, Mayfair</strong>. My kitchen has been my canvas
+        for over a decade — from Marriott's Alto Vino in Bengaluru, to the
+        pre-opening line of Lucia's at Sheraton Grand Doha, to the sauce
+        pass of a 2-Michelin chef's bistro.
+      </p>
+      <p class="about__text">
+        I cook Italian food the way I learned to respect it — slowly, honestly,
+        and with a fresh sheet of pasta on the bench every morning. I believe
+        great service begins before service: in the mise en place, the
+        inventories, and the quiet consistency of showing up.
+      </p>
+
+      <ul class="about__chips">
+        <li>Fresh Pasta</li>
+        <li>Sauce Section</li>
+        <li>HACCP Knowledge</li>
+        <li>Pre-Opening</li>
+        <li>Leadership</li>
+        <li>Team of 28–30</li>
+      </ul>
+
+      <blockquote class="about__quote">
+        <span class="quote__mark">“</span>
+        To distinguish myself professionally by improving and enhancing my
+        cooking techniques, knowledge, and style of work.
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SIGNATURE SKILLS (MENU CARD) ===== -->
+<section class="menu" id="signature">
+  <div class="section__head">
+    <p class="eyebrow">— The Chef's Specialties —</p>
+    <h2 class="section__title">Signature Skills</h2>
+    <p class="section__sub">A tasting menu of what I bring to the pass.</p>
+  </div>
+
+  <div class="menu__card">
+    <div class="menu__row">
+      <div class="menu__dish">
+        <h3>Fresh Handmade Pasta</h3>
+        <p>Ravioli, tagliatelle, cappelletti — rolled, shaped, and sauced to order.</p>
+      </div>
+      <span class="menu__dots"></span>
+      <span class="menu__price">Speciality</span>
+    </div>
+    <div class="menu__row">
+      <div class="menu__dish">
+        <h3>Sauce & Main Course Section</h3>
+        <p>From velvety ragù to precision-seared meats, timed to a calm pass.</p>
+      </div>
+      <span class="menu__dots"></span>
+      <span class="menu__price">Signature</span>
+    </div>
+    <div class="menu__row">
+      <div class="menu__dish">
+        <h3>Pizza, Risotto & Antipasti</h3>
+        <p>Wood-fired discipline from the Sheraton main kitchen days.</p>
+      </div>
+      <span class="menu__dots"></span>
+      <span class="menu__price">Classic</span>
+    </div>
+    <div class="menu__row">
+      <div class="menu__dish">
+        <h3>Menu R&D with Head Chef</h3>
+        <p>Mise en place, tastings, and bringing new concepts onto the line.</p>
+      </div>
+      <span class="menu__dots"></span>
+      <span class="menu__price">Creative</span>
+    </div>
+    <div class="menu__row">
+      <div class="menu__dish">
+        <h3>Kitchen Leadership</h3>
+        <p>Rotas for 28–30, inventory, ordering, and running pass in head chef's absence.</p>
+      </div>
+      <span class="menu__dots"></span>
+      <span class="menu__price">Command</span>
+    </div>
+    <div class="menu__row">
+      <div class="menu__dish">
+        <h3>HACCP & Food Safety</h3>
+        <p>Paperwork, local municipality rules, personal hygiene standards upheld.</p>
+      </div>
+      <span class="menu__dots"></span>
+      <span class="menu__price">Certified</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== JOURNEY TIMELINE ===== -->
+<section class="journey" id="journey">
+  <div class="section__head">
+    <p class="eyebrow">— The Journey —</p>
+    <h2 class="section__title">From Mumbai to Mayfair</h2>
+    <p class="section__sub">Three countries, seven kitchens, one obsession.</p>
+  </div>
+
+  <div class="timeline">
+
+    <article class="tl-item tl-item--right">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <span class="tl-date">Dec 2024 — Present</span>
+        <h3>Chef De Partie</h3>
+        <p class="tl-place">Nipotina, MDS Hospitality &nbsp;·&nbsp; London, UK</p>
+        <ul>
+          <li>Running the sauce section; relieving every station including pastry.</li>
+          <li>Managing ordering and inventory for the full kitchen.</li>
+          <li>Supporting senior chef on mise en place for new menu launches.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="tl-item tl-item--left">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <span class="tl-date">Dec 2023 — Nov 2024</span>
+        <h3>Chef De Partie</h3>
+        <p class="tl-place">Socca Bistro, Mayfair &nbsp;·&nbsp; London, UK</p>
+        <p class="tl-badge">Owned by 2-Michelin Chef Claude Bosi</p>
+        <ul>
+          <li>Sauce section lead; reliever across every station.</li>
+          <li>Kitchen ordering and inventory ownership.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="tl-item tl-item--right">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <span class="tl-date">Oct — Nov 2023</span>
+        <h3>Jr. Sous Chef</h3>
+        <p class="tl-place">Lucia's, Sheraton Grand Doha &nbsp;·&nbsp; Doha, Qatar</p>
+        <ul>
+          <li>Promoted on integrity, honesty, and consistency.</li>
+          <li>Ran kitchen operations and pass in the head chef's absence.</li>
+          <li>Built rotas for a 28–30 member team; controlled food cost.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="tl-item tl-item--left">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <span class="tl-date">Jan — Sep 2023</span>
+        <h3>Chef De Partie · Pre-Opening</h3>
+        <p class="tl-place">Lucia's, Sheraton Grand Doha &nbsp;·&nbsp; Doha, Qatar</p>
+        <ul>
+          <li>Pre-opening team member — HACCP paperwork, hygiene, municipal rules.</li>
+          <li>In-charge of Main Course section and fresh pasta.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="tl-item tl-item--right">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <span class="tl-date">Feb — Dec 2022</span>
+        <h3>Commis Chef</h3>
+        <p class="tl-place">Sheraton Grand Doha &nbsp;·&nbsp; Doha, Qatar</p>
+        <ul>
+          <li>La Veranda fine-dining Italian: pasta and meat to hotel standards.</li>
+          <li>Main Kitchen feeding Al Hubara, Atrium, and In-Room Dining.</li>
+          <li>Fresh pasta, pizza, risotto mise en place at scale.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="tl-item tl-item--left">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <span class="tl-date">Dec 2020 — Dec 2021</span>
+        <h3>Line Cook · In-Charge</h3>
+        <p class="tl-place">Wok & Grill Cloud Kitchen &nbsp;·&nbsp; Mumbai, India</p>
+        <ul>
+          <li>Led a team of five commis after first three months.</li>
+          <li>Mise en place for fast-paced service; allergy-safe prep.</li>
+          <li>Meat and grocery requisitions; cold storage discipline.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="tl-item tl-item--right">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <span class="tl-date">Jun 2019 — Jul 2020</span>
+        <h3>Commis Chef</h3>
+        <p class="tl-place">Bengaluru Marriott Hotel Whitefield &nbsp;·&nbsp; India</p>
+        <ul>
+          <li>Alto Vino fine-dining Italian — pasta & meat section.</li>
+          <li>Fresh home-made ravioli and authentic handmade pastas.</li>
+          <li>Daily amuse-bouche; meat to guest-requested doneness.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="tl-item tl-item--left">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <span class="tl-date">May 2018 — May 2019</span>
+        <h3>Culinary Intern</h3>
+        <p class="tl-place">Renaissance Powai / Marriott Executive Apartment &nbsp;·&nbsp; Mumbai, India</p>
+        <ul>
+          <li>One-year internship across multiple kitchens.</li>
+          <li>Continental buffet, pantry, and à la carte pickup.</li>
+          <li>Knife work, ingredient discovery, foundational technique.</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== AWARDS ===== -->
+<section class="awards" id="awards">
+  <div class="section__head">
+    <p class="eyebrow">— Recognition —</p>
+    <h2 class="section__title">Honours & Highlights</h2>
+  </div>
+
+  <div class="awards__grid">
+    <div class="award">
+      <div class="award__icon">★</div>
+      <h3>Employee of the Month</h3>
+      <p class="award__org">Sheraton Grand Doha</p>
+      <p class="award__year">September 2022</p>
+    </div>
+    <div class="award award--feature">
+      <div class="award__icon">◈</div>
+      <h3>Bronze Medal</h3>
+      <p class="award__org">Salon Culinary Doha — 5-Course Menu Category</p>
+      <p class="award__year">2022</p>
+    </div>
+    <div class="award">
+      <div class="award__icon">⚽</div>
+      <h3>FIFA World Cup 2022</h3>
+      <p class="award__org">Hospitality team · Doha, Qatar</p>
+      <p class="award__year">2022</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="edu" id="education">
+  <div class="section__head">
+    <p class="eyebrow">— Training —</p>
+    <h2 class="section__title">Education</h2>
+  </div>
+
+  <div class="edu__grid">
+    <div class="edu__card">
+      <span class="edu__year">2019</span>
+      <h3>B.Sc. Culinary Art</h3>
+      <p>D.Y. Patil University, Navi Mumbai</p>
+    </div>
+    <div class="edu__card">
+      <span class="edu__year">2019</span>
+      <h3>City & Guilds Culinary Diploma — Level 2</h3>
+      <p>City & Guilds London · via D.Y. Patil University</p>
+    </div>
+    <div class="edu__card">
+      <span class="edu__year">2016</span>
+      <h3>HSC Education</h3>
+      <p>D.Y. Patil University, Navi Mumbai</p>
+    </div>
+    <div class="edu__card">
+      <span class="edu__year">2014</span>
+      <h3>SSC Education</h3>
+      <p>Gyan Vikas High School, Airoli</p>
+    </div>
+  </div>
+
+  <div class="edu__extra">
+    <div class="lang">
+      <h4>Languages</h4>
+      <p><strong>Mother Tongues:</strong> Hindi · Marathi</p>
+      <p><strong>Also Speaks:</strong> English</p>
+    </div>
+    <div class="lang">
+      <h4>Off the Line</h4>
+      <p>Reading novels · Cricket · Films & series</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="contact__wrap">
+    <p class="eyebrow eyebrow--light">— Let's Cook Together —</p>
+    <h2 class="contact__title">Looking for a chef who shows up &<br/>cooks like he means it?</h2>
+
+    <div class="contact__grid">
+      <a href="mailto:Chefrahulgupta@gmail.com" class="ct-card">
+        <span class="ct-icon">✉</span>
+        <span class="ct-label">Email</span>
+        <span class="ct-val">Chefrahulgupta@gmail.com</span>
+      </a>
+      <a href="tel:+447880132858" class="ct-card">
+        <span class="ct-icon">☎</span>
+        <span class="ct-label">UK Phone</span>
+        <span class="ct-val">+44 7880 132858</span>
+      </a>
+      <a href="tel:+918369772206" class="ct-card">
+        <span class="ct-icon">☎</span>
+        <span class="ct-label">India Phone</span>
+        <span class="ct-val">+91 8369 772206</span>
+      </a>
+      <a href="https://www.linkedin.com/in/rahulkumar-gupta-a3356a235" target="_blank" rel="noopener" class="ct-card">
+        <span class="ct-icon">in</span>
+        <span class="ct-label">LinkedIn</span>
+        <span class="ct-val">rahulkumar-gupta</span>
+      </a>
+      <a href="https://www.instagram.com/rahulsgupta143/" target="_blank" rel="noopener" class="ct-card">
+        <span class="ct-icon">◎</span>
+        <span class="ct-label">Instagram</span>
+        <span class="ct-val">@rahulsgupta143</span>
+      </a>
+      <div class="ct-card ct-card--static">
+        <span class="ct-icon">⌖</span>
+        <span class="ct-label">Based In</span>
+        <span class="ct-val">W1K 2PS, London, UK</span>
+      </div>
+    </div>
+
+    <a href="mailto:Chefrahulgupta@gmail.com" class="btn btn--primary btn--big">Send a Message</a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="footer__mark">RG</span>
+      <div>
+        <p class="footer__name">Rahulkumar Gupta</p>
+        <p class="footer__role">Chef De Partie · London</p>
+      </div>
+    </div>
+    <p class="footer__sig">— Cooked with care since 2018 —</p>
+    <p class="footer__copy">© <span id="yr"></span> Rahulkumar Gupta. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
